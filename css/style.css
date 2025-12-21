@@ -1,0 +1,10 @@
+body{
+    background-color: #1e1c47;
+    color:rgb(228, 227, 232);
+}
+.container{
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
