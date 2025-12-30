@@ -17,6 +17,14 @@ body {
   width: 700px;
   margin: 40px  auto 40px 40px;
   padding: 20px;
+  h3{
+    margin-top: 32px;
+    margin-bottom: 12px;v
+  }
+  h1 {
+    margin-bottom: 20px;
+}
+line-height: 1.7;
 }
 
 /* bloco lado a lado */
@@ -29,6 +37,14 @@ body {
   display: flex;
   gap: 150px;
   align-items: flex-start;
+   h3{
+    margin-top: 32px;
+    margin-bottom: 12px;v
+  }
+  h1 {
+    margin-bottom: 20px;
+}
+line-height: 1.7;
 }
 
 /* texto */
@@ -74,4 +90,29 @@ body {
 
 .botoes button:hover {
   background-color: #e0e0e0;
+}
+/* pagina do reativo*/ 
+.layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 40px auto 40px 40px;
+  h3{
+    margin-top: 32px;
+    margin-bottom: 12px;v
+  }
+   h1 {
+    margin-bottom: 20px;
+}
+
+}
+
+.bloco {
+    position: relative; 
+    flex: 1;
+    padding: 32px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #180b21, #29037c);
+    line-height: 1.7;
 }
