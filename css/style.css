@@ -10,12 +10,9 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-
   padding: 24px 40px;
   margin-bottom: 40px;
-
-  background: linear-gradient(#000000, #020430, #14003e,#050250);
-  border-radius: 1px;
+  border-radius: 2px;
 }
 
 .cabecalho h1 {
@@ -46,6 +43,11 @@ body {
   color: #ffffff;
 }
 
+.Estrategia {
+font-family: aria;
+text-align: center;
+}
+
 /* bloco principal */
 .container {
   width: 700px;
@@ -53,6 +55,8 @@ body {
   padding: 20px;
   line-height: 1.7;
   flex-wrap: nowrap;
+  font-family: arial;
+  font-size: 18px;
 }
 
 .container h1 {
@@ -62,6 +66,7 @@ body {
 .container h3 {
   margin-top: 32px;
   margin-bottom: 12px;
+  font-size: 32px;
 }
 
 /* bloco lado a lado */
@@ -70,7 +75,7 @@ body {
   width: 100%;
   margin: 40px auto 40px 40px;
   padding: 30px;
-  background: linear-gradient( #191620, #140e88,#120238);
+  background: linear-gradient( #13082c, #033b52,#120238);
   border-radius: 20px;
   display: flex;
   gap: 150px;
@@ -91,9 +96,8 @@ body {
 .conteudo {
   width: 65%;
   max-width: 700px;
+  font-size: 18px;
 }
-
-.conteudo h1,
 .conteudo h2 {
   margin-bottom: 10px;
 }
@@ -120,14 +124,19 @@ body {
   padding: 12px;
   border-radius: 50px;
   border: 1px solid #000000;
-  background: linear-gradient(#211348, #1a2dff, #1b0844);
+  background: linear-gradient(#2f186d, #1a2dff, #1b0844);
   cursor: pointer;
   font-size: 14px;
   color:#ffffff
+
 }
 
 .botoes button:hover {
   background-color: #e0e0e0;
+}
+.Estrategia{
+font-size: 56px;
+align-items: center;
 }
 
 /* página do reativo */
@@ -135,7 +144,7 @@ body {
   display: flex;
   align-items: flex-start;
   gap: 40px;
-  max-width: 1200px;
+  max-width: 1100px;
   margin: 40px auto 40px 40px;
 }
 
@@ -148,19 +157,26 @@ body {
   margin-bottom: 12px;
 }
 
+.bloco:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
 .bloco {
   position: relative;
   flex: 1;
   padding: 32px;
   border-radius: 12px;
-  background: linear-gradient(135deg, #130746, #2d0388);
+  border-style: groove;
+  border-color: #01071c;
+  background: linear-gradient(#1e0059, #35769b, #041039);
   line-height: 1.7;
   flex-wrap: nowrap;
 }
+
 .layout2{
 display: flex;
 flex-wrap: nowrap;
-margin: 40px 4opx auto 40px;
+margin: 40px;
 border-radius:12px ;
 max-width: 1200px;
 gap: 40px;
@@ -171,6 +187,9 @@ flex:1;
 position: relative;
 padding: 50px;
 border-radius: 12px;
+border-style: ridge;
+
+border-color: #641f9c;
 max-width: 1200px;
 gap:40px;
 background: linear-gradient(#58155d00, #4a0d69,#150237);
@@ -180,26 +199,110 @@ background: linear-gradient(#58155d00, #4a0d69,#150237);
   margin: 60px auto;
   padding: 40px;
 }
-
-.hero {
+.layout3{
+  display: flex;
+  flex-direction: column;
+  max-width: 900px;
+  margin:40px;
+  gap:40px;
   position: relative;
-  width: 100%;
-  height: 400px;
+  border-radius: 12px;
+}
+{
+.margin-bottom: 20px;
 }
 
-.svg-area img {
-  width: 300px;
-  position: relative;
-  z-index: 2;
+.bloco3{
+padding: 50px;
+border-radius: 22px;
+border-style: groove;
+border-color: #57125b;
+gap:40px;
+background: linear-gradient(#4a0d69,#050250,#1a2dff);
+}
+.bloco3:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.4);
 }
 
-/* A LINHA QUE SAI */
-.linha {
-  position: absolute;
-  top: 50%;
-  left: 250px;     /* começa perto do cérebro */
-  width: 600px;    /* passa MUITO além */
-  height: 4px;
-  background: linear-gradient(90deg, #3b82f6, #60a5fa);
-  z-index: 1;
+.layout4{
+  padding: 50px;
+  border-radius:12px;
+  max-width: 900px;
+  margin:40px;
+  gap:40px;
+  position: relative;
+  flex-direction: row;
+}
+.bloco4{
+  padding: 50px;
+  border-radius: 22px;
+  border-style: groove;
+  border-color: #150237;
+  gap:40px;
+  flex:1;background: linear-gradient(hsla(175, 77%, 49%, 0.727), #0351725c);
+  
+}.cabecalho {
+  padding: 20px;
+  background-color: #050250;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+/* Introdução */
+.intro-servicos {
+  text-align: center;
+  padding: 40px;
+}
+
+/* Serviços */
+.lista-servicos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 40px;
+}
+
+.servico {
+  padding: 25px;
+  border-radius: 20px;
+  background: linear-gradient(#4a0d69, #050250);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover (animação) */
+.servico:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 40px;
+}
+
+.cta button {
+  padding: 15px 30px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  background-color: #1a2dff;
+  color: white;
+  font-size: 16px;
+}
+
+/* Rodapé */
+.rodape {
+  text-align: center;
+  padding: 20px;
+  background-color: #050250;
 }
